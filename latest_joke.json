@@ -1,12 +1,6 @@
 {
-  "has_joke": true,
-  "jokes": [
-    {
-      "timestamp": "[31:55]",
-      "joke_text": "我老爸平時看我講黃色笑話，差不多也是130",
-      "explanation": "主持人游庭皓藉由父親聽自己講黃色笑話時血壓飆高到130的趣事，作為呼應國安基金官員血壓飆高的幽默自嘲。"
-    }
-  ],
-  "video_id": "xtm25IvPd9E",
-  "fetch_date": "2026-12-20"
+  "has_joke": false,
+  "jokes": [],
+  "video_id": "WckxJjzKXDI",
+  "fetch_date": "2026-12-21"
 }
