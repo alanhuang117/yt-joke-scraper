@@ -1,6 +1,12 @@
 {
-  "has_joke": false,
-  "jokes": [],
-  "video_id": "WckxJjzKXDI",
-  "fetch_date": "2026-12-21"
+  "has_joke": true,
+  "jokes": [
+    {
+      "timestamp": "10:58",
+      "joke_text": "之前不是講說兩個姐妹淘聚在一起聊感情，那閨蜜問：哎你這輩子到底睡過幾個男人呢？那女的說：有很多個。那閨蜜說：你別敷衍我，你到底睡過幾個？那女的說：到底的還真的沒有一個。",
+      "explanation": "利用「到底」一詞的雙關語意，將詢問數量程度的副詞「到底」，轉化為字面上的「到底（發生關係）」之意。"
+    }
+  ],
+  "video_id": "vuKev1H6jSA",
+  "fetch_date": "2026-12-23"
 }
